@@ -14,7 +14,7 @@
     "jest": "^26.4.2"
   },
   "dependencies": {
-    "aws-cdk-lib": "2.13.0",
+    "aws-cdk-lib": "2.189.1",
     "constructs": "^10.0.0"
   }
 }
